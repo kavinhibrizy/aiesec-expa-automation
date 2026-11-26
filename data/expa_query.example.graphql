@@ -1,0 +1,8 @@
+# Template for EXPA_QUERY_FILE.
+# Replace this file with the verified staging GraphQL query after checking
+# the real schema in Altair against the EXPA staging endpoint.
+#
+# Placeholder only — do not run against staging without a verified query.
+query VerifyInAltair {
+  __typename
+}

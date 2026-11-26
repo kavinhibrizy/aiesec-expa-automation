@@ -1,0 +1,26 @@
+[
+  {
+    "signup_id": "SIGNUP-001",
+    "category": "Leadership",
+    "phone_masked": "**********001",
+    "draft_message": "Halo Budi! 👋 Terima kasih sudah mendaftar di AIESEC Indonesia. Kami melihat kamu punya ketertarikan di bidang kepemimpinan — dan kami senang sekali kamu ada di sini! 🌟 Yuk kita ngobrol lebih lanjut soal hal-hal yang mungkin cocok buatmu di AIESEC. Klik link ini untuk mulai percakapan kita ya 😊",
+    "click_to_chat": "https://wa.me/6281200000001?text=Halo%20Budi%21%20%F0%9F%91%8B%20Terima%20kasih%20sudah%20mendaftar%20di%20AIESEC%20Indonesia.%20Kami%20melihat%20kamu%20punya%20ketertarikan%20di%20bidang%20kepemimpinan%20%E2%80%94%20dan%20kami%20senang%20sekali%20kamu%20ada%20di%20sini%21%20%F0%9F%8C%9F%20Yuk%20kita%20ngobrol%20lebih%20lanjut%20soal%20hal-hal%20yang%20mungkin%20cocok%20buatmu%20di%20AIESEC.%20Klik%20link%20ini%20untuk%20mulai%20percakapan%20kita%20ya%20%F0%9F%98%8A",
+    "needs_review": "False"
+  },
+  {
+    "signup_id": "SIGNUP-003",
+    "category": "Technical",
+    "phone_masked": "**********003",
+    "draft_message": "Halo Rizky! 👋 Makasih udah daftar di AIESEC Indonesia ya! Sepertinya kamu punya minat di bidang teknologi — keren banget! 💻 Kami pengin cerita lebih banyak tentang apa yang bisa AIESEC tawarkan buat kamu. Yuk kita mulai ngobrol dan kenalan lebih jauh! 😊",
+    "click_to_chat": "https://wa.me/6281200000003?text=Halo%20Rizky%21%20%F0%9F%91%8B%20Makasih%20udah%20daftar%20di%20AIESEC%20Indonesia%20ya%21%20Sepertinya%20kamu%20punya%20minat%20di%20bidang%20teknologi%20%E2%80%94%20keren%20banget%21%20%F0%9F%92%BB%20Kami%20pengin%20cerita%20lebih%20banyak%20tentang%20apa%20yang%20bisa%20AIESEC%20tawarkan%20buat%20kamu.%20Yuk%20kita%20mulai%20ngobrol%20dan%20kenalan%20lebih%20jauh%21%20%F0%9F%98%8A",
+    "needs_review": "False"
+  },
+  {
+    "signup_id": "SIGNUP-006",
+    "category": "Other",
+    "phone_masked": "**********006",
+    "draft_message": "Halo Nurul! 👋 Terima kasih telah mendaftar di AIESEC Indonesia. Kami senang kamu tertarik untuk bergabung! 🌍 Kami ingin mengenal kamu lebih jauh dan berbagi tentang pengalaman-pengalaman yang ada di AIESEC. Yuk kita ngobrol — klik link ini untuk memulai! 😊",
+    "click_to_chat": "https://wa.me/6281200000006?text=Halo%20Nurul%21%20%F0%9F%91%8B%20Terima%20kasih%20telah%20mendaftar%20di%20AIESEC%20Indonesia.%20Kami%20senang%20kamu%20tertarik%20untuk%20bergabung%21%20%F0%9F%8C%8D%20Kami%20ingin%20mengenal%20kamu%20lebih%20jauh%20dan%20berbagi%20tentang%20pengalaman-pengalaman%20yang%20ada%20di%20AIESEC.%20Yuk%20kita%20ngobrol%20%E2%80%94%20klik%20link%20ini%20untuk%20memulai%21%20%F0%9F%98%8A",
+    "needs_review": "True"
+  }
+]

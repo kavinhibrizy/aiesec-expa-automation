@@ -1,0 +1,11 @@
+{
+  "_comment": "Template for EXPA_MAPPING_FILE. Replace placeholders after verifying the real staging GraphQL response in Altair.",
+  "list_path": "data.<verify_list_path_in_altair>",
+  "fields": {
+    "id": "<verify_id_field_in_altair>",
+    "full_name": "<verify_name_field_in_altair>",
+    "phone": "<verify_phone_field_in_altair>",
+    "interest_text": "<verify_interest_field_in_altair>",
+    "created_at": "<verify_timestamp_field_in_altair>"
+  }
+}

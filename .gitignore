@@ -23,3 +23,4 @@ logs/*.log
 # Generated data files
 data/*.db
 data/review_drafts.json
+data/review_drafts.json.bak

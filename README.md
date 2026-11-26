@@ -74,6 +74,9 @@ flowchart TD
 | `app/database.py` | SQLite schema (`contacts`, `processing_log`), HMAC-SHA256 phone hashing, phone masking, duplicate detection, and `DatabaseError` wrapping. |
 | `app/notifier.py` | Dual-channel alert helper (logger + optional webhook) with regex sanitisation (`sanitize_detail`) that never raises. |
 | `data/mock_signups.json` | 9 fictional Indonesian sign-up records covering Leadership, Technical, ambiguous, empty interest, invalid phone, duplicate ID, and duplicate phone cases. |
+| `data/expa_mapping.example.json` | Placeholder JSON field-mapping template for `EXPA_MAPPING_FILE` (to be completed after verifying EXPA staging in Altair). |
+| `data/expa_query.example.graphql` | Placeholder GraphQL query template for `EXPA_QUERY_FILE` (to be replaced after verifying the staging schema in Altair). |
+| `data/review_drafts.example.json` | Safe sample output showing the structure of generated `data/review_drafts.json` entries (using fictional mock data). |
 | `logs/.gitkeep` | Keeps the `logs/` directory tracked in Git while `logs/*.log` stays ignored. |
 | `tests/__init__.py` | Package marker for `tests`. |
 | `tests/test_data_processor.py` | Unit tests for phone normalisation, first-name extraction, validation errors, batch isolation, and mock file loading. |
@@ -84,7 +87,7 @@ flowchart TD
 | `tests/test_expa_client.py` | Offline unit tests (mocked HTTP) for `MockSource`, URL safety rules, missing config errors, field mapping, retries, and log secret safety. |
 | `tests/test_pipeline.py` | Offline integration tests for `run_pipeline` and `main`: happy path, idempotency, isolated failures, privacy checks, corrupt backup, and atomic writes. |
 | `.env.example` | Template of supported environment variables with placeholder values only. |
-| `.gitignore` | Excludes `.env`, virtual environments, caches, `*.db`, `data/*.db`, `data/review_drafts.json`, and `logs/*.log`. |
+| `.gitignore` | Excludes `.env`, virtual environments, caches, `*.db`, `data/*.db`, `data/review_drafts.json`, `data/review_drafts.json.bak`, and `logs/*.log`. |
 | `requirements.txt` | Runtime and test dependencies (`requests`, `python-dotenv`, `pydantic`, `pytest`). |
 | `README.md` | Project overview, setup, architecture, privacy, and verification documentation. |
 | `docs/ai_prompt.md` | Verbatim AI prompt, schema examples, design rationale, validation rules, and keyword fallback limitations. |
@@ -211,7 +214,7 @@ Classification is implemented in `app/classifier.py`:
   - Log messages and `processing_log.detail` contain only `signup_id`, reason codes, counts, `category`, `classification_source`, `phone_masked`, and exception class names.
   - `app/notifier.py` applies `sanitize_detail()` to redact any sequence of 7+ digits and email-like strings before logging or posting alerts, and truncates details to 500 characters.
   - `Settings.__repr__` in `app/config.py` masks `expa_access_token`, `llm_api_key`, and `phone_hash_salt` as `'***'`.
-- **`.env` and `.gitignore`**: Secrets live only in a local `.env` file (not committed). `.gitignore` excludes `.env`, `venv/`, `.venv/`, `__pycache__/`, `*.pyc`, `*.db`, `data/*.db`, `data/review_drafts.json`, `logs/*.log`, and test/IDE caches.
+- **`.env` and `.gitignore`**: Secrets live only in a local `.env` file (not committed). `.gitignore` excludes `.env`, `venv/`, `.venv/`, `__pycache__/`, `*.pyc`, `*.db`, `data/*.db`, `data/review_drafts.json`, `data/review_drafts.json.bak`, `logs/*.log`, and test/IDE caches.
 - **Local-only runtime files**: `data/review_drafts.json` (and `.bak` if created) contains `first_name` in `draft_message` and full E.164 digits inside `wa.me` `click_to_chat` URLs, so it stays strictly local and git-ignored.
 - **Staging-only EXPA guard**: `ExpaGraphQLSource.__init__` rejects any non-`https` URL and explicitly blocks the production host `gis-api.aiesec.org` with `ExpaConfigError("production is not allowed for development")`.
 
@@ -249,4 +252,4 @@ Classification is implemented in `app/classifier.py`:
 
 ## Test Results
 
-Test result: <fill in after running python -m pytest -q>
+Test result (`python -m pytest -q`): `242 passed` (offline suite with mocked HTTP and `tmp_path` SQLite).
