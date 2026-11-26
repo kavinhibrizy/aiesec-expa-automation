@@ -1,0 +1,65 @@
+[
+  {
+    "id": "SIGNUP-001",
+    "full_name": "Budi Santoso",
+    "phone": "081200000001",
+    "interest_text": "Saya sangat tertarik dengan program kepemimpinan AIESEC karena ingin mengembangkan kemampuan leadership dan manajemen tim.",
+    "created_at": "2026-11-01T08:00:00+07:00"
+  },
+  {
+    "id": "SIGNUP-002",
+    "full_name": "Dewi Rahayu",
+    "phone": "081200000002",
+    "interest_text": "I want to grow as a leader, improve my public speaking, and inspire others through community initiatives and team management.",
+    "created_at": "2026-11-01T09:15:00+07:00"
+  },
+  {
+    "id": "SIGNUP-003",
+    "full_name": "Rizky Pratama",
+    "phone": "081200000003",
+    "interest_text": "Saya ingin belajar software engineering, machine learning, dan pengembangan aplikasi mobile untuk mendukung karier di bidang teknologi.",
+    "created_at": "2026-11-01T10:30:00+07:00"
+  },
+  {
+    "id": "SIGNUP-004",
+    "full_name": "Sari Wulandari",
+    "phone": "081200000004",
+    "interest_text": "Passionate about data science, cloud infrastructure, and open-source contribution. Looking to sharpen my Python and DevOps skills.",
+    "created_at": "2026-11-01T11:00:00+07:00"
+  },
+  {
+    "id": "SIGNUP-005",
+    "full_name": "Andi Firmansyah",
+    "phone": "081200000005",
+    "interest_text": "Saya tertarik mengikuti program AIESEC untuk mendapat pengalaman baru, baik dalam kepemimpinan maupun proyek-proyek teknologi.",
+    "created_at": "2026-11-01T11:45:00+07:00"
+  },
+  {
+    "id": "SIGNUP-006",
+    "full_name": "Nurul Hidayah",
+    "phone": "081200000006",
+    "interest_text": "",
+    "created_at": "2026-11-01T12:00:00+07:00"
+  },
+  {
+    "id": "SIGNUP-007",
+    "full_name": "Fajar Kurniawan",
+    "phone": "0812",
+    "interest_text": "Ingin bergabung dengan komunitas AIESEC dan mengembangkan jaringan internasional.",
+    "created_at": "2026-11-01T13:00:00+07:00"
+  },
+  {
+    "id": "SIGNUP-001",
+    "full_name": "Budi Santoso",
+    "phone": "081200000001",
+    "interest_text": "Duplicate record — same id as SIGNUP-001.",
+    "created_at": "2026-11-01T14:00:00+07:00"
+  },
+  {
+    "id": "SIGNUP-009",
+    "full_name": "Maya Kusuma",
+    "phone": "081200000001",
+    "interest_text": "Berbeda id tetapi nomor telepon sama dengan SIGNUP-001, digunakan untuk uji coba deteksi duplikat berbasis nomor telepon.",
+    "created_at": "2026-11-01T15:00:00+07:00"
+  }
+]

@@ -1,0 +1,25 @@
+# Secrets — never commit
+.env
+
+# Virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Database files
+*.db
+
+# Log files (keep the placeholder)
+logs/*.log
+
+# Test / IDE caches
+.pytest_cache/
+.idea/
+.vscode/
+
+# Generated data files
+data/*.db
+data/review_drafts.json
